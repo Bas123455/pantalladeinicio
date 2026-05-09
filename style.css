@@ -1,0 +1,69 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html, body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    font-family:Arial, sans-serif;
+    background:black;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.bloqueado{
+    pointer-events:none;
+}
+
+.container{
+    display:flex;
+    flex-direction:column;
+    width:100%;
+    height:100%;
+}
+
+.parte{
+    flex:1;
+}
+
+.candado{
+    position:absolute;
+    top:40px;
+    left:50%;
+    transform:translateX(-50%);
+    font-size:28px;
+    color:white;
+    display:none;
+}
+
+.numero {
+    position: absolute;
+    top: 90px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 110px;
+    color: white;
+    font-weight: 500;
+    text-align: center;
+    display: none;
+    
+    /* MODIFICA ESTO */
+    line-height: 0.85; /* Un valor menor a 1 hará que se peguen más */
+}
+
+.fecha {
+    position: absolute;
+    /* --- Ajuste aquí --- */
+    top: 280px; /* Antes estaba en 320px, al bajarlo a 260px sube hacia los números */
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 22px;
+    color: white;
+    white-space: nowrap; /* Evita que la fecha se rompa en dos líneas */
+    display: none;
+}
